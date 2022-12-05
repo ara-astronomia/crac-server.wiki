@@ -5,6 +5,6 @@ In questa manuale sono pubblicati gli schemi dei collegamenti hardware di CRaC e
  
 ***
 ## _**INDICE**_
-* [1. elenco componenti]
+* [1. elenco componenti](https://github.com/ara-astronomia/crac-server/wiki/elenco-componenti)
 * [2. Schema GPIO]
 * [3. Wiring ]
