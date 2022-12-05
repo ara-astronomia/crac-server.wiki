@@ -1,4 +1,4 @@
-8> n.1  Pc : [Pc a scheda singola]( Raspberry PI0 W https://www.raspberrypi.com/products/raspberry-pi-zero/)
+8> n.1  Pc : [Pc a scheda singola Raspberry PI0 W]( https://www.raspberrypi.com/products/raspberry-pi-zero/)
 
 > n.2 controller : [Motor Drive Controller Board DC Dual H-Bridge L298N](https://www.amazon.it/JZK-Stepper-Stepping-H-Bridge-Controllo/dp/B08M8R35MQ/ref=asc_df_B08M8R35MQ/?tag=googshopit-21&linkCode=df0&hvadid=598286517116&hvpos=&hvnetw=g&hvrand=4089665608638217749&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=1008736&hvtargid=pla-1467114756471&psc=1)
 
