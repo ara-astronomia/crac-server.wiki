@@ -1,10 +1,11 @@
 Benvenuti nel manuale di crac-server.
 
-In questa manuale sono pubblicati gli schemi dei collegamenti hardware di CRaC e dei GPio.
+In questo manuale verrà descritto il funzionamento dell'elettronica di controllo di CRaC.
 
  
 ***
 ## _**INDICE**_
-* [1. elenco componenti](https://github.com/ara-astronomia/crac-server/wiki/elenco-componenti)
-* [2. Schema GPIO](https://github.com/ara-astronomia/crac-server/wiki/Schema-GPIO)
-* [3. Wiring ](https://github.com/ara-astronomia/crac-server/wiki/Wiring)
+* [1. descrizione]
+* [2. elenco componenti](https://github.com/ara-astronomia/crac-server/wiki/elenco-componenti)
+* [3. Schema GPIO](https://github.com/ara-astronomia/crac-server/wiki/Schema-GPIO)
+* [4. Wiring ](https://github.com/ara-astronomia/crac-server/wiki/Wiring)
