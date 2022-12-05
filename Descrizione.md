@@ -1,6 +1,6 @@
-l'elettronica di controllo di CRaC è basata su un pc a scheda singola con tecnologia ARM, il Raspberry PI0 W.
+L'elettronica di controllo di CRaC è basata su un pc a scheda singola con tecnologia ARM, il Raspberry PI0 W.
 
-Sul Raspebberry è installato un OS Raspbian.
+Sul Raspeberry è installato un OS Raspbian.
 
 Ai **GPIO** del Raspberry sono connessi una serie di dispositivi I/O.
 
