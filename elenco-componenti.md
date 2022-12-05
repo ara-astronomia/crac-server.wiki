@@ -7,3 +7,5 @@
 > n.2 attuatori lineari (motori tende):[Attuatore lineare a 12V, 750 mm di corsa utile e 1500 Nm di forza di spinta e forza di trazione = 80% forza di spinta](https://www.amazon.it/Attuatore-Sollevatore-Elettrico-Elettricit%C3%A0-Metallurgia/dp/B07T7N7K7M/ref=sr_1_5?keywords=attuatore+lineare+750+mm+12+v&qid=1670236813&sr=8-5)
 
 > n. 5 relè (controllo dispositivi):[relè per il controllo degli attuatori elettrici  ](https://www.az-delivery.de/it/products/relais-modul?variant=8138392043616)
+
+* [pagina precedente ](https://github.com/ara-astronomia/crac-server/wiki/Descrizione) *[pagina seguente](https://github.com/ara-astronomia/crac-server/wiki/Schema-GPIO)
