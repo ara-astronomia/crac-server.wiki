@@ -1,10 +1,9 @@
 tabella dei collegamenti dei Gpio del Rapberry PI0
 
-(Attenzione versione non completa mancante dei collegamenti ai relè)
+![Schema_GPIO_RaspberryPI0W](https://user-images.githubusercontent.com/29541165/206161486-478ec45f-4c97-4d9f-9b4a-4ca34c50ae5e.png)
 
-![schema_GPIO](https://user-images.githubusercontent.com/29541165/205620718-ac5656d1-57e9-4d93-8253-c463319f10b3.png)
-
-[scarica lo schemaGPIO_L298N.ods](https://github.com/ara-astronomia/crac-server/files/10153443/schemaGPIO_L298N.ods)
+[scarica lo schemaGPIO_RaspberryPI0W.ods](https://github.com/ara-astronomia/crac-server/files/10175323/schemaGPIO_RaspberryPI0W.ods)
 
 
 * [pagina precedente ](https://github.com/ara-astronomia/crac-server/wiki/elenco-componenti) *[pagina seguente](https://github.com/ara-astronomia/crac-server/wiki/Wiring)
+
