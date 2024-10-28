@@ -6,4 +6,5 @@ Qui è rappresentato lo schema dei collegamenti tra i componenti di CRaC
 
 
 * [pagina precedente ](https://github.com/ara-astronomia/crac-server/wiki/Schema-GPIO)
+* [pagina seguente ](https://github.com/ara-astronomia/crac-server/wiki/Connections)
 
