@@ -9,4 +9,4 @@ In questo manuale verrà descritto il funzionamento dell'elettronica di controll
 * [2. elenco componenti](https://github.com/ara-astronomia/crac-server/wiki/elenco-componenti)
 * [3. Schema GPIO](https://github.com/ara-astronomia/crac-server/wiki/Schema-GPIO)
 * [4. Wiring ](https://github.com/ara-astronomia/crac-server/wiki/Wiring)
-* [5. Connections ] (https://github.com/ara-astronomia/crac-server/wiki/Connections)
+* [5. Connections ](https://github.com/ara-astronomia/crac-server/wiki/Connections)
