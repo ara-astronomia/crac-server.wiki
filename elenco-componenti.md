@@ -8,5 +8,7 @@
 
 > n. 5 relè (controllo dispositivi):[relè per il controllo degli attuatori elettrici  ](https://www.az-delivery.de/it/products/relais-modul?variant=8138392043616)
 
+***
+
 * [pagina precedente ](https://github.com/ara-astronomia/crac-server/wiki/Descrizione) 
 * [pagina seguente](https://github.com/ara-astronomia/crac-server/wiki/Schema-GPIO)
