@@ -5,6 +5,8 @@ tabella dei collegamenti dei Gpio del Rapberry PI0
 [scarica lo schemaGPIO_RaspberryPI0W.ods](https://github.com/ara-astronomia/crac-server/files/10175323/schemaGPIO_RaspberryPI0W.ods)
 
 
+***
+
 * [pagina precedente ](https://github.com/ara-astronomia/crac-server/wiki/elenco-componenti) 
 * [pagina seguente](https://github.com/ara-astronomia/crac-server/wiki/Wiring)
 
